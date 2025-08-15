@@ -1,0 +1,16 @@
+[Unit]
+Description="Taosc Test Progress."
+After=systemd-networkd.service udisks2.service
+
+[Service]
+ExecStart=/home/rpdzkj/Sqlite3/sqlite_test/SqliteTest
+WorkingDirectory=/home/rpdzkj/Sqlite3/sqlite_test/
+Restart=on-abnormal
+RestartSec=10
+User=root
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target
+
